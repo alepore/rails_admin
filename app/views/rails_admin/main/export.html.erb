@@ -21,7 +21,7 @@
     </div>
     <div class="control-group row">
       <div class="col-sm-12">
-        <div class="card bg-light my-2 reverse-selection" rel="tooltip" role="button" title="<%= t('admin.export.click_to_reverse_selection') %>">
+        <div class="card bg-body-tertiary my-2 reverse-selection" rel="tooltip" role="button" title="<%= t('admin.export.click_to_reverse_selection') %>">
           <div class="card-body p-2">
             <b><%= t('admin.export.fields_from', name: @model_config.label_plural.downcase) %></b>
           </div>
@@ -57,7 +57,7 @@
       <% fields = field.associated_model_config.export.with(controller: self.controller, view: self, object: (associated_model = field.associated_model_config.abstract_model.model).new).visible_fields.select{ |f| !f.association? } %>
       <div class="control-group row">
         <div class="col-sm-12">
-          <div class="card bg-light my-2 reverse-selection" rel="tooltip" role="button" title="<%= t('admin.export.click_to_reverse_selection') %>">
+          <div class="card bg-body-tertiary my-2 reverse-selection" rel="tooltip" role="button" title="<%= t('admin.export.click_to_reverse_selection') %>">
             <div class="card-body p-2">
               <b><%= t('admin.export.fields_from_associated', name: field.label.downcase) %></b>
             </div>
