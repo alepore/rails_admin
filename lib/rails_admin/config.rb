@@ -74,6 +74,8 @@ module RailsAdmin
 
       # Bootstrap CSS classes used for Navigation bar
       attr_accessor :navbar_css_classes
+      # Bootstrap color mode. Can be :light or :dark.
+      attr_accessor :color_mode
 
       # show Gravatar in Navigation bar
       attr_accessor :show_gravatar
@@ -329,6 +331,7 @@ module RailsAdmin
         @main_app_name = proc { [Rails.application.engine_name.titleize.chomp(' Application'), 'Admin'] }
         @registry = {}
         @navbar_css_classes = %w[navbar-dark bg-primary border-bottom]
+        @color_mode = 'light'
         @show_gravatar = true
         @navigation_static_links = {}
         @navigation_static_label = nil
